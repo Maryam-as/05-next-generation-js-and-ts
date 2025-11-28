@@ -1,4 +1,5 @@
 // https://compat-table.github.io/compat-table/es6/
+// https://academind.com/tutorials/
 
 /**
  * "let" and "const"
@@ -72,3 +73,25 @@ printOutput(add3(40, 2));
 const add4 = (a: number, b: number = 1) => a + b;
 
 printOutput(add4(5));
+
+/**
+ * The Spread Operator (...)
+ */
+const hobbies = ['Sports', 'Cooking'];
+const activeHobbies = ['Hiking', ...hobbies];
+
+// activeHobbies.push(hobbies[0], hobbies[1]);
+// activeHobbies.push(...hobbies); // string[]
+
+console.log(activeHobbies);
+
+const person = {
+  name: 'Max',
+  age: 30,
+};
+
+// We're copying the pointer at this person object in memory into this copiedPerson constant,
+// but we aren't actually creating a copy of this object
+// const copiedPerson = person;
+
+const copiedPerson = { ...person };
