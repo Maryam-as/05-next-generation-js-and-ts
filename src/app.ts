@@ -5,11 +5,11 @@
  * "let" and "const"
  */
 
-const userName = 'Max';
+// const userName = 'Max';
 // userName = "Maximilian"; // Cannot assign to 'userName' because it is a constant.
-let age = 30;
+// let age = 30;
 
-age = 29;
+// age = 29;
 
 // var:
 // we should NOT use var anymore
@@ -28,9 +28,9 @@ console.log(result);
 
 // let work the same as var; it also has global & function scope, BUT it also has block scope
 
-if (age > 20) {
-  var isOld = true;
-}
+// if (age > 20) {
+//   var isOld = true;
+// }
 
 // we get an error in TypeScript, but we actually would not get one in JavaScript
 // console.log(isOld); // Variable 'isOld' is used before being assigned.
@@ -86,7 +86,7 @@ const activeHobbies = ['Hiking', ...hobbies];
 console.log(activeHobbies);
 
 const person = {
-  name: 'Max',
+  firstName: 'Max',
   age: 30,
 };
 
@@ -120,3 +120,20 @@ const add6 = (...numbers: [number, number, number]) => {
 
 // const addedNumbers2 = add6(5, 10, 2, 3.7); // Expected 3 arguments, but got 4.
 const addedNumbers2 = add6(5, 10, 2);
+
+/**
+ * Array & Object Destructuring
+ */
+// const hobby1 = hobbies[0];
+// const hobby2 = hobbies[1];
+
+// Array destructuring
+// we can use rest operator ... to store the remaining array elements, if any, into a new array: remainingHobbies
+const [hobby1, hobby2, ...remainingHobbies] = hobbies;
+
+console.log(hobbies, hobby1, hobby2);
+
+// Object destructuring
+const { firstName: userName, age } = person;
+
+console.log(userName, age, person);
