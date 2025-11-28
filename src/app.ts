@@ -4,7 +4,7 @@
  * "let" and "const"
  */
 
-const userName = "Max";
+const userName = 'Max';
 // userName = "Maximilian"; // Cannot assign to 'userName' because it is a constant.
 let age = 30;
 
@@ -40,3 +40,26 @@ if (age > 20) {
 //   let a;
 //   const b = 1;
 // }
+
+/**
+ * Arrow Functions
+ */
+const add2 = (a: number, b: number) => {
+  return a + b;
+};
+
+console.log(add2(2, 5));
+
+// advantages:
+// shorter syntax:
+const add3 = (a: number, b: number) => a + b;
+
+const printOutput: (a: number | string) => void = output => console.log(output);
+
+const button = document.querySelector('button');
+
+if (button) {
+  button.addEventListener('click', event => console.log(event));
+}
+
+printOutput(add3(40, 2));
