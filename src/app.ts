@@ -95,3 +95,28 @@ const person = {
 // const copiedPerson = person;
 
 const copiedPerson = { ...person };
+
+/**
+ * Rest Parameters
+ */
+
+// rest parameter ... will merge all incoming values into an array
+// It's a really useful feature for accepting an unlimited amount of arguments
+const add5 = (...numbers: number[]) => {
+  return numbers.reduce((acc, num) => acc + num, 0);
+};
+
+const addedNumbers = add5(5, 10, 2, 3.7);
+
+console.log(addedNumbers);
+
+// Some built-in methods work like this, e.g. push() method:
+// (method) Array<string>.push(...items: string[]): number
+
+// we can combine rest operator with tuples:
+const add6 = (...numbers: [number, number, number]) => {
+  return numbers.reduce((acc, num) => acc + num, 0);
+};
+
+// const addedNumbers2 = add6(5, 10, 2, 3.7); // Expected 3 arguments, but got 4.
+const addedNumbers2 = add6(5, 10, 2);
