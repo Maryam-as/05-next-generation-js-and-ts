@@ -63,3 +63,12 @@ if (button) {
 }
 
 printOutput(add3(40, 2));
+
+/**
+ * Default Function Parameters
+ */
+
+// Important note: default parameter/s should be last in the list, because defalt arguments are NOT skipped when you call the function
+const add4 = (a: number, b: number = 1) => a + b;
+
+printOutput(add4(5));
